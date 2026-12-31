@@ -136,6 +136,12 @@ object ClockFloatingSheetBinder {
         val clockStyleList: RecyclerView = view.requireViewById(R.id.clock_style_list)
         clockStyleList.initStyleList(appContext, clockStyleAdapter)
         val clockStyleListContainer: View = view.requireViewById(R.id.clock_style_list_container)
+        LosPlusClockControlsBinder.bind(
+            root = clockStyleContent,
+            colorUpdateViewModel = colorUpdateViewModel,
+            shouldAnimateColor = isClockStyleActive,
+            lifecycleOwner = lifecycleOwner,
+        )
 
         val axisPresetSliderContainer: View =
             clockStyleContent.requireViewById(R.id.clock_face_width_container)

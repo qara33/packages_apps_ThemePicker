@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LOS+ Community Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="losplus_custom_clock_label">Custom clock style</string>
+</resources>

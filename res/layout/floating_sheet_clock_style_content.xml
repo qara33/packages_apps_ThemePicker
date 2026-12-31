@@ -87,5 +87,35 @@
             android:theme="@style/Theme.Material3.DynamicColors.DayNight" />
         </LinearLayout>
 
+    <LinearLayout
+        android:id="@+id/losplus_lockscreen_controls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:layout_marginTop="12dp">
+
+        <TextView
+            android:id="@+id/losplus_custom_clock_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/losplus_custom_clock_label"
+            android:textAppearance="@style/TextAppearance.DeviceDefault.Small.LabelMedium"
+            android:textColor="@color/system_on_surface_variant"
+            android:layout_marginBottom="6dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/losplus_custom_clock_row"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+    </LinearLayout>
+
 </LinearLayout>
 
